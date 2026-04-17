@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css"
+    />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"
+    ></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Almendra+SC&family=Atma:wght@300;400;500;600;700&family=Audiowide&family=Funnel+Display:wght@300..800&family=Imperial+Script&family=Indie+Flower&family=Jolly+Lodger&family=Jua&family=Kirang+Haerang&family=Knewave&family=Rubik+Burned&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="projects.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg "
+      aria-label="Offcanvas navbar large "
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"> Kunal Krishn</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar2"
+          aria-controls="offcanvasNavbar2"
+          aria-label="Toggle navigation"
+          style="border: 1px rgb(108, 117, 236) solid"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="offcanvas offcanvas-end"
+          tabindex="-1"
+          id="offcanvasNavbar2"
+          aria-labelledby="offcanvasNavbar2Label"
+        >
+          <div class="offcanvas-header justify-content-center my-0">
+            <h4 class="offcanvas-title" id="offcanvasNavbar2Label">
+              Portfolio Menu
+            </h4>
+            <button
+              type="button"
+              class="btn-close btn-close-black"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul
+              class="navbar-nav nav nav-pills justify-content-end me-3 flex-grow-1"
+            >
+              <li class="nav-item">
+                <a class="nav-link mx-1 px-3" href="index.html">Home</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link mx-1 px-3" href="about.html">About Me</a>
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link mx-1 px-3 active"
+                  aria-current="page"
+                  href="projects.html"
+                  >My Projects</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-1 px-3" href="contact.html">Contact Me</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!------------------------------------------------------------------------>
+    <div class="container rounded-3">
+      <div class="row row-col-1 col-head justify-content-center mx-auto mt-3 pt-3 pb-3">
+        <h1 class="text-center pt-3 head-heading">Featured Projects</h1>
+        <p class="text-center head-para px-2">
+          A look at my recent projects, tracking my growth from basic pages to
+          fully responsive layouts.
+        </p>
+      </div>
+      <div class="projects row pb-3 pt-5">
+        <div class="col col-lg-4 card-col d-flex justify-content-center">
+          <div class="card my-2" style="width: 23rem">
+            <img
+              src="images/profile-card.png"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <span class="badge text-bg-info pb-2">HTML</span>
+              <span class="badge text-bg-success pb-2">CSS</span>
+              <span class="badge text-bg-warning pb-2">Media Queries</span>
+              <h5 class="card-title">Responsive Profile Card System</h5>
+              <p class="card-text text-secondary" style="font-size: 1.05rem">
+                A pixel-perfect profile interface designed to build an
+                unshakable foundation in document flow and traditional layout
+                techniques. Engineered intentionally without relying on modern
+                frameworks (Grid/Flexbox) to master core CSS positioning and
+                query logic.
+              </p>
+              <a
+                href="https://kunal2742.github.io/hackathon-profile/"
+                target="_blank"
+                class="btn btn-primary  mt-4 align-self-end"
+                target="_blank"
+                >Visit Project</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col col-lg-4 card-col d-flex justify-content-center">
+          <div class="card my-2" style="width: 23rem">
+            <img
+              src="images/circuit and coil.png"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <span class="badge text-bg-info pb-2">HTML</span>
+              <span class="badge text-bg-success pb-2">CSS Grid</span>
+              <span class="badge text-bg-warning pb-2">Flexbox</span>
+              <h5 class="card-title">Circuit and Coil Layout Architecture</h5>
+              <p class="card-text text-secondary" style="font-size: 1.05rem">
+                An advanced, fully responsive web application interface
+                prioritizing modern grid structures and flexbox components.
+                Features intricate layout patterns and fluid typography ensuring
+                seamless viewing experiences across all device form factors.
+              </p>
+              <a
+                href="https://kunal2742.github.io/Circuit-and-Coil/ "
+                target="_blank"
+                class="btn btn-primary  mt-4 align-self-end"
+                target="_blank""
+                >Visit Project</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col col-lg-4 card-col d-flex justify-content-center">
+          <div class="card my-2" style="width: 23rem">
+            <img src="images/upcoming.png" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <span class="badge text-bg-info pb-2">HTML</span>
+              <span class="badge text-bg-success pb-2"> Tailwind CSS</span>
+              <span class="badge text-bg-warning pb-2">JavaScript</span>
+              <h5 class="card-title">Developing Responsive UI with Tailwind</h5>
+              <p class="card-text text-secondary" style="font-size: 1.05rem">
+                An upcoming responsive web project. I am combining Tailwind CSS
+                to build modern layouts without heavy frameworks, and plain
+                JavaScript to add lightweight user interactivity
+              </p>
+              <a
+                href="#"
+                class="btn btn-secondary disabled mt-3 align-self-end"
+                style="cursor: not-allowed; pointer-events: stroke"
+                >Upcoming</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="width: 100%; background-color: #d4d3d3">
+      <footer class="my-0" style="width: 100%; background-color: #d4d3d3">
+        <p class="text-center text-body-secondary">
+          © 2026 Kunal Krishn. Built with Passion.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
